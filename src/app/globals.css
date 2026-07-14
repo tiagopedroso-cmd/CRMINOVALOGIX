@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+:root {
+  --brand: #0BB5BB;
+  --brand-bright: #0CC3CA;
+  --brand-600: #089198;
+  --brand-700: #066E73;
+  --brand-400: #38D4D8;
+  --brand-300: #8AE6E9;
+  --brand-100: #D7F4F4;
+  --brand-50: #EEFAFA;
+
+  --navy-900: #06222A;
+  --navy-800: #0A2E37;
+  --navy-700: #103A44;
+
+  --white: #FFFFFF;
+  --ink: #1A2127;
+  --ink-700: #39434D;
+  --bg: #F5F8F8;
+  --bg-200: #EAF0F0;
+  --card: #FFFFFF;
+  --line: #E2E9E9;
+  --line-strong: #CFDADA;
+  --muted: #66727A;
+  --muted-2: #94A1A8;
+
+  --success: #16A36A;
+  --success-bg: #E4F6EE;
+  --danger: #E0483E;
+  --danger-bg: #FBEAE8;
+  --warning: #DE9A2A;
+  --warning-bg: #FBF1E1;
+
+  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  --shadow-sm: 0 2px 6px rgba(10, 30, 33, .07), 0 1px 2px rgba(10, 30, 33, .05);
+  --shadow-md: 0 10px 28px rgba(10, 46, 55, .09), 0 2px 8px rgba(10, 46, 55, .05);
+  --shadow-lg: 0 26px 64px rgba(10, 46, 55, .14), 0 8px 18px rgba(10, 46, 55, .07);
+  --shadow-brand: 0 12px 30px rgba(11, 181, 187, .32);
+  --ring: 0 0 0 4px rgba(11, 181, 187, .20);
+
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ease: cubic-bezier(.4, 0, .2, 1);
+  --dur-fast: 140ms;
+  --dur: 220ms;
+  --dur-slow: 420ms;
+}
+
+@theme inline {
+  --color-brand: var(--brand);
+  --color-brand-bright: var(--brand-bright);
+  --color-brand-600: var(--brand-600);
+  --color-brand-700: var(--brand-700);
+  --color-brand-400: var(--brand-400);
+  --color-brand-300: var(--brand-300);
+  --color-brand-100: var(--brand-100);
+  --color-brand-50: var(--brand-50);
+  --color-navy-900: var(--navy-900);
+  --color-navy-800: var(--navy-800);
+  --color-navy-700: var(--navy-700);
+  --color-ink: var(--ink);
+  --color-ink-700: var(--ink-700);
+  --color-bg: var(--bg);
+  --color-bg-200: var(--bg-200);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-muted: var(--muted);
+  --color-muted-2: var(--muted-2);
+  --color-success: var(--success);
+  --color-success-bg: var(--success-bg);
+  --color-danger: var(--danger);
+  --color-danger-bg: var(--danger-bg);
+  --color-warning: var(--warning);
+  --color-warning-bg: var(--warning-bg);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background: var(--bg);
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  letter-spacing: -.02em;
+  margin: 0;
+}
+
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: var(--r-pill);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-2);
+}
+
+.input {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  padding: 9px 12px;
+  font-size: 14px;
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background: var(--white);
+  transition: border-color var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: var(--ring);
+}
+
+.input::placeholder {
+  color: var(--muted-2);
+}
